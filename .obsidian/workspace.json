@@ -4,21 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "b14b1db124240639",
+        "id": "f009e51653f0ff9e",
         "type": "tabs",
         "children": [
           {
-            "id": "edf3d55a8550bdc0",
+            "id": "e769fd430353b168",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "U/1er Semestre/Fundamentos Programacion/Notas Proyecto Final.md",
-                "mode": "source",
-                "source": false
+                "file": "U/Mapa curricular.canvas",
+                "viewState": {
+                  "x": 994.5168241587334,
+                  "y": 579.6564096491378,
+                  "zoom": -0.5432300253205686
+                }
               },
-              "icon": "lucide-file",
-              "title": "Notas Proyecto Final"
+              "icon": "lucide-layout-dashboard",
+              "title": "Mapa curricular"
             }
           }
         ]
@@ -56,7 +59,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#Tis1",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -101,7 +104,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "bde2c7a4e71ad7da",
@@ -117,7 +121,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "U/1er Semestre/Ti's/Busqueda visual E commerce.md",
+                "file": "U/1er Semestre/Ti's/Unidad 4 Presentaciones.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -136,6 +140,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "U/1er Semestre/Ti's/Unidad 4 Presentaciones.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -164,6 +169,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "U/1er Semestre/Ti's/Unidad 4 Presentaciones.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -172,7 +178,8 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -189,29 +196,34 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "edf3d55a8550bdc0",
+  "active": "e769fd430353b168",
   "lastOpenFiles": [
+    "U/1er Semestre/Ti's/Unidad 4 Presentaciones.md",
+    "U/1er Semestre/Fundamentos Programacion/Notas Proyecto Final.md",
+    "Untitled.md",
+    "U/U DB.base",
+    "U/U.md",
+    "markdown-cheat-sheet.md",
+    "Personal/Japanese PopRockR&B.md",
+    "Untitled.base",
+    "U/1er Semestre/Sem 1.md",
+    "U/Mapa curricular.canvas",
+    "U/1er Semestre/Fundamentos Programacion/notas presentacion arreglos.md",
+    "U/TemporalNoteAdministration.md",
+    "U/1er Semestre/Untitled",
     "U/1er Semestre/Fundamentos Programacion/Fundamentos programacion.md",
     "U/1er Semestre/Fundamentos Programacion/semana 14-20.md",
-    "U/1er Semestre/Fundamentos Programacion/Notas Proyecto Final.md",
     "U/1er Semestre/Ti's/Unidad 3.md",
-    "U/Mapa curricular.canvas",
     "U/1er Semestre/Ti's/Unidad 3 Presentaciones.md",
     "U/1er Semestre/Ti's/Busqueda visual E commerce.md",
-    "U/U DB.base",
     "U/1er Semestre/Ti's/Unidad 2 presentaciones.md",
-    "Personal/Japanese PopRockR&B.md",
     "Personal/Music DATA",
-    "markdown-cheat-sheet.md",
     "Personal",
     "U/1er Semestre/Ti's/Unidad 2.md",
-    "U/1er Semestre/Sem 1.md",
-    "Untitled.base",
     "U/1er Semestre/Ti's/TIPOS DE TECNOLOGIAS DE INFORMACION.md",
     "U/1er Semestre/Ti's/TI.md",
     "U/1er Semestre/Semana de ingenieria 32.md",
     "U/1er Semestre/Fundamentos Programacion/2-08-2026.md",
-    "U/U.md",
     "U/1er Semestre/Ti's/Tareas/Tarea 8 -sep-26.md",
     "U/1er Semestre/Ti's/Tareas/Tarea 27-ago-26.md",
     "Plan Curricular - Sistemas computacionales (2023).jpg",
@@ -223,7 +235,6 @@
     "U",
     "Tareas/3-12-2026.md",
     "Tareas/3-6-2026.md",
-    "Notas",
     "Welcome.md"
   ]
 }

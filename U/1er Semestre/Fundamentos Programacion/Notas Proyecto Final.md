@@ -7,7 +7,7 @@
 - Día festivo se paga el doble
 - El chofer operador sin faltas recibe $125 de bono de asistencia 
 _subtotal 1_
-- Para la categoría de chofer operador tabla (número de vueltas díarias {0-10} )
+- Para la categoría de chofer operador tabla (número de vueltas diarias {0-10} 
 ### Administrativo
 - No recibe bono de asistencia
 - No recibe bonos por vueltas
@@ -21,3 +21,8 @@ _subtotal 1_
 - Menos Infonavit
 - Menos IMSS
 _Total Pago **NOMINA**_
+
+
+
+dias que trabajo
+sueldo diario por 7
