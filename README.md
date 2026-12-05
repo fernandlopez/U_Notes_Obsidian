@@ -1,4 +1,4 @@
 university notes along Computer Systems engineering
 
 - **Commits Format**:
-[{mm}-{dd}-{yyyy}-{SEM}-{period}]
+[{dd}-{mm}-{yyyy}-{SEM}-{period}]
